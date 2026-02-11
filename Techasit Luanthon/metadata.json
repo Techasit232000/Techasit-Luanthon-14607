@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "description": "BlackBerry Satellite Messenger with integrated MangoDB Cloud Terminal and Live Satellite Voice/Video link.",
+  "name": "App"
+}
